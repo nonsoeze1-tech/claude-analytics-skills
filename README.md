@@ -10,13 +10,31 @@ Pasting instructions into a chat works once. A skill is a standard: it loads aut
 
 ## The skills
 
+They cover the full delivery lifecycle of a BI team, not just the code: intake → ticket → spec → build → review → ship → communicate → incident.
+
+**Scoping & requirements**
+
 | Skill | What it does |
 |---|---|
-| `sql-review` | Reviews SQL the way a senior engineer would: correctness traps first, then performance, then style |
-| `dbt-model` | Builds dbt models that follow layer conventions, with tests and docs treated as part of the model, not an afterthought |
+| `analytics-ticket` | Converts stakeholder requests into Jira/Linear tickets with acceptance criteria, dependencies, and a validation plan |
+| `dashboard-spec` | Interviews stakeholders' questions into a written spec, with sign-off and change handling, before any dashboard gets built |
 | `metric-definition` | Forces every new metric through a governance template: definition, grain, edge cases, owner, tests |
-| `dashboard-spec` | Interviews stakeholders' questions into a written spec before any dashboard gets built |
+
+**Build & review**
+
+| Skill | What it does |
+|---|---|
+| `dbt-model` | Builds dbt models that follow layer conventions, with tests and docs treated as part of the model, not an afterthought |
+| `sql-review` | Reviews SQL the way a senior engineer would: correctness traps first, then performance, then style |
+| `analytics-pr` | PR descriptions that carry validation evidence: reconciliation, spot checks, metric continuity, downstream impact, rollback |
+
+**Communicate & operate**
+
+| Skill | What it does |
+|---|---|
+| `stakeholder-update` | Slack progress updates, ship announcements, delay notices, and async standups, written for phone-skimming |
 | `exec-insights` | Turns query results into executive-ready summaries that lead with the decision, not the methodology |
+| `data-incident` | "This number looks wrong": triage, stakeholder comms, containment, root cause, and blameless postmortems |
 
 ## Install
 

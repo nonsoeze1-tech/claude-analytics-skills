@@ -47,6 +47,14 @@ Sign-off: <stakeholder name, date>
 3. **Real-time is a cost, not a default.** Anything fresher than daily batch must name the decision that changes intraday.
 4. **The spec gets a yes before development.** Async-friendly: send the spec, get written sign-off, then build. Changed requirements after sign-off update the spec first.
 
+## Handling requirement changes after sign-off
+
+Requirements changing is normal; losing track of them is not. When a stakeholder asks for something different mid-build:
+
+1. Update the spec first, not the dashboard. The spec gets a change log line: date, what changed, who asked, size impact (none / days / re-scope).
+2. If the change moves the delivery date, the date change goes in the same message that accepts the change. Accepting scope silently and slipping loudly is backwards.
+3. Three material changes = a re-scope conversation, not a fourth edit. The original decision the dashboard serves may have changed; re-interview.
+
 ## Step 3: After sign-off
 
 Hand back: the agreed spec, the build checklist (models needed, metric definitions needed, access setup), and a realistic sequence. First version ships small: the primary question answered well beats twelve tiles answered vaguely.
